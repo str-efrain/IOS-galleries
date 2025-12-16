@@ -9,9 +9,10 @@ import SwiftUI
 
 @main
 struct ios_galleryApp: App {
+    @State var galleryDS = GalleryDataStore()
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ContentView().environment(galleryDS)
         }
     }
 }
